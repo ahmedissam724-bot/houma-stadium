@@ -1,5 +1,5 @@
 /* Names, colours and difficulty. All teams are fictional. */
-const CONFIG={saveKey:'houma-stadium-v1',shareUrl:'https://ahmedissam724-bot.github.io/houma-stadium/',seconds:100,
+const CONFIG={saveKey:'houma-stadium-v1',shareUrl:'',seconds:100,
   title:'بطولة الحومة ستاديوم',motto:'في الإتحاد قوة',
   me:{name:'فريق الإتحاد',shirt:'#ffffff',trim:'#c8202f',shorts:'#0b7a43',sock:'#ffffff',num:'#0b7a43',gk:'#ff9d1e'},
   rounds:['ثمن النهائي','ربع النهائي','نصف النهائي','النهائي'],
