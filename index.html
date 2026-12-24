@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>بطولة الحومة ستاديوم</title>
+<meta name="claude:search" content="Arabic browser football game: a five-a-side street tournament played at night in a caged neighbourhood pitch with floodlights, supporters, flags and zellige. The player leads the Ittihad team through four knockout rounds, or plays a friendly or a penalty shoot-out. Touch joystick, mouse or keyboard. Similar to arcade soccer and penalty kick games.">
+<meta name="description" content="لعبة كرة قدم على المتصفح، بدون تحميل. قُد فريق الإتحاد إلى كأس الحومة.">
+<meta property="og:title" content="بطولة الحومة ستاديوم"><meta property="og:description" content="في الإتحاد قوة. العب الآن مجانًا على المتصفح."><meta property="og:image" content="https://ahmedissam724-bot.github.io/houma-stadium/thumb.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://ahmedissam724-bot.github.io/houma-stadium/"><meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta name="twitter:card" content="summary_large_image">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="game" aria-label="ملعب الحومة"></canvas>
+<div id="hud" class="off"><button id="pause" class="round" data-a="pause" aria-label="إيقاف مؤقت"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+  <div id="board"><span id="n0"></span><b id="s0">0</b><i id="clock">0'</i><b id="s1">0</b><span id="n1"></span></div></div>
+<div id="dots" class="off"></div>
+<div id="shout" role="status"></div>
+<div id="pad" class="off"><div id="stick"><i></i></div><button id="bShoot"></button><button id="bPass"></button></div>
+
+<section id="menu" class="screen"><div class="stage"><img class="wide" src="hero.jpg" alt="بطولة الحومة ستاديوم، طريق الإتحاد"><img class="tall" src="hero-tall.jpg" alt="">
+  <button class="gold" data-a="cup" id="go">العب الآن مجانًا!</button>
+  <div class="more"><button data-a="pens">ركلات الترجيح</button><button data-a="friendly">مباراة ودية</button><button data-a="help">كيف تلعب؟</button><button data-a="share">شارك أصدقاءك</button></div></div>
+  <button class="round" id="sound" data-a="sound" aria-label="الصوت"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/></svg></button></section>
+
+<section id="road" class="screen veil off"><div class="card"><h2>طريق الإتحاد</h2><p id="roadP"></p><ol id="steps"></ol><button class="gold" data-a="next" id="next"></button><div class="pair"><button data-a="home">القائمة</button><button data-a="reset">بطولة جديدة</button></div></div></section>
+
+<section id="help" class="screen veil off"><div class="card"><h2>كيف تلعب؟</h2><ul class="how">
+  <li><b>التحرك</b>اسحب إصبعك على نصف الشاشة الأيسر، أو استعمل الأسهم</li><li><b>التمرير</b>وجّه اللاعب نحو زميله ثم اضغط «مرّر» أو المفتاح Z</li><li><b>التسديد</b>اضغط «سدّد» مطوّلًا للقوة ثم ارفع إصبعك، أو المسافة. إن احمرّ الشريط طارت الكرة</li><li><b>الدفاع</b>«افتك» لانتزاع الكرة، و«بدّل» لتغيير اللاعب</li><li><b>الترجيح</b>المس الشاشة حين يصل الهدف إلى الزاوية. وعند الحراسة اختر يمينًا أو وسطًا أو يسارًا، وراقب جسد اللاعب</li></ul><button class="gold" data-a="home">فهمت</button></div></section>
+
+<section id="paused" class="screen veil off"><div class="card"><h2>استراحة</h2><button class="gold" data-a="resume">أكمل اللعب</button><div class="pair"><button data-a="soundText" id="st"></button><button data-a="home">القائمة</button></div></div></section>
+
+<section id="end" class="screen veil off"><div class="card"><img id="cup" src="trophy.jpg" alt="كأس البطولة"><h2 id="eT"></h2><div id="eS"></div><p id="eP"></p><button class="gold" data-a="cont" id="cont"></button><div class="pair"><button data-a="share">شارك النتيجة</button><button data-a="home">القائمة</button></div></div></section>
+
+<section id="sharer" class="screen veil off"><div class="card"><h2>شارك أصدقاءك</h2><p id="msg"></p><a class="gold" id="fb" target="_blank" rel="noopener">شارك على فيسبوك</a><button data-a="copy" id="copy">انسخ الرسالة والرابط</button><button data-a="unshare">رجوع</button></div></section>
+<script src="config.js"></script><script src="match.js"></script><script src="audio.js"></script><script src="render.js"></script><script src="main.js"></script></body></html>
